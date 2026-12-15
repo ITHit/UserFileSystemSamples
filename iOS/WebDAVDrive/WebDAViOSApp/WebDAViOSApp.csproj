@@ -65,12 +65,12 @@
   <ItemGroup>
     <ProjectReference Include="..\..\..\macOS\Common\Core\Common.Core.iOS.csproj" />
     <ProjectReference Include="..\..\..\macOS\WebDAVDrive\WebDAVCommon\WebDAVCommon.iOS.csproj" />
-    <PackageReference Include="ITHit.FileSystem.IOS" Version="9.2.29685.0" />
+    <PackageReference Include="ITHit.FileSystem.IOS" Version="9.2.29698.0" />
     <!-- Builds the File Provider extension so it can be embedded into the app bundle. -->
     <ProjectReference Include="..\WebDAVFileProviderExtension\WebDAVFileProviderExtension.csproj" ReferenceOutputAssembly="false" />
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="ITHit.FileSystem" Version="9.2.29685.0" />
+    <PackageReference Include="ITHit.FileSystem" Version="9.2.29698.0" />
     <PackageReference Include="ITHitWebDAVClient" Version="7.1.5051" />
   </ItemGroup>
   <ItemGroup>

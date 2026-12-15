@@ -26,6 +26,6 @@
     <OutputPath>bin-ios\Release</OutputPath>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="ITHit.FileSystem" Version="9.2.29685.0" />
+    <PackageReference Include="ITHit.FileSystem" Version="9.2.29698.0" />
   </ItemGroup>
 </Project>

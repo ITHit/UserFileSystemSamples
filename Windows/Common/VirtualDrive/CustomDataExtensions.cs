@@ -2,6 +2,7 @@ using System;
 using System.IO;
 using System.Threading.Tasks;
 
+using ITHit.FileSystem;
 using ITHit.FileSystem.Windows;
 
 

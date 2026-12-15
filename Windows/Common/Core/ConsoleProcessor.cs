@@ -118,9 +118,7 @@ namespace ITHit.FileSystem.Samples.Common.Windows
                             await keyValCommands.Value.StopEngineAsync();
                         }
 
-                        bool removeSparsePackage = FileSystem.Windows.Package.PackageRegistrar.IsRunningWithSparsePackageIdentity() ?
-                            keyInfo.Modifiers.HasFlag(ConsoleModifiers.Shift) : false;
-                        await registrar.UnregisterAllSyncRootsAsync(this.providerId, removeSparsePackage);
+                        await registrar.UnregisterAllSyncRootsAsync(this.providerId, false);
 
                         if (onAppExit != null)
                         {

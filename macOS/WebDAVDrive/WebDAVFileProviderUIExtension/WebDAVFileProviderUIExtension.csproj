@@ -71,7 +71,7 @@
   <ItemGroup>
     <ProjectReference Include="..\..\Common\Core\Common.Core.csproj" />
     <ProjectReference Include="..\WebDAVCommon\WebDAVCommon.csproj" />
-    <PackageReference Include="ITHit.FileSystem.Mac" Version="9.2.29685.0" />
+    <PackageReference Include="ITHit.FileSystem.Mac" Version="9.2.29698.0" />
   </ItemGroup>
   <ItemGroup>
     <Content Include="..\WebDAVMacApp\Resources\appsettings.json" Link="Resources\appsettings.json" />

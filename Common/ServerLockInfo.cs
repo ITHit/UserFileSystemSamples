@@ -1,5 +1,6 @@
 using System;
 
+using ITHit.FileSystem;
 
 namespace ITHit.FileSystem.Samples.Common
 {

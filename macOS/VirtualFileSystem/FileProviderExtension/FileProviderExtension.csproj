@@ -57,7 +57,7 @@
   <ItemGroup>
     <PackageReference Include="System.Security.Permissions" Version="10.0.9" />
     <PackageReference Include="System.Threading.AccessControl" Version="10.0.9" />
-    <PackageReference Include="ITHit.FileSystem.Mac" Version="9.2.29685.0" />
+    <PackageReference Include="ITHit.FileSystem.Mac" Version="9.2.29698.0" />
   </ItemGroup>
   <ItemGroup>
     <Content Include="..\VirtualFileSystemMacApp\Resources\appsettings.json" Link="Resources\appsettings.json" />

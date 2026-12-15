@@ -11,6 +11,7 @@ using System.IO;
 using System.Collections.Concurrent;
 using System.Threading;
 
+using ITHit.FileSystem;
 
 namespace ITHit.FileSystem.Samples.Common.Windows
 {

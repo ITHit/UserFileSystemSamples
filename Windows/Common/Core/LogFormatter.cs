@@ -16,6 +16,8 @@ using ITHit.FileSystem.Extensions;
 using Windows.Storage.Search;
 using System.Text;
 
+using ITHit.FileSystem;
+
 namespace ITHit.FileSystem.Samples.Common.Windows
 {
     /// <summary>

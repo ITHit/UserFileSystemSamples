@@ -100,7 +100,7 @@
   <ItemGroup>
     <PackageReference Include="System.Security.Permissions" Version="10.0.9" />
     <PackageReference Include="System.Threading.AccessControl" Version="10.0.9" />
-    <PackageReference Include="ITHit.FileSystem.Mac" Version="9.2.29685.0" />
+    <PackageReference Include="ITHit.FileSystem.Mac" Version="9.2.29698.0" />
   </ItemGroup>
   <!-- AfterBuild embed + signing as MSBuild targets so they run under `dotnet build`
        (the old <CustomCommands> were VS-for-Mac only and ignored by dotnet build). -->
